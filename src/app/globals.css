@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f7f5ed;
+  --foreground: #244c3e;
+
+  --akam-green: #155747;
+  --akam-dark-green: #123f35;
+  --akam-sage: #dcebe1;
+  --akam-gold: #d9a94f;
+  --akam-text: #40564b;
+  --akam-muted: #626d65;
+  --akam-white: #ffffff;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: Arial, Helvetica, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--akam-text);
+  font-family: Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: Georgia, "Times New Roman", serif;
+  color: var(--akam-dark-green);
+  font-weight: 400;
+}
+
+/* Keep Tailwind heading colour classes working */
+h1.text-white,
+h2.text-white,
+h3.text-white,
+h4.text-white {
+  color: #ffffff !important;
+}
+
+p {
+  color: var(--akam-muted);
+  line-height: 1.7;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  cursor: pointer;
+}
+
+::selection {
+  background: var(--akam-sage);
+  color: var(--akam-dark-green);
+}
